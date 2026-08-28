@@ -1,0 +1,40 @@
+# Çevre Değişkenleri ve Sanal Ortamlar
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / Optimize Edilmiş Dosyalar
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch ve Model Ağırlıkları (Depoya yüklenmemesi gereken büyük dosyalar)
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.pb
+*.tflite
+weights/
+
+# Test Verileri / Görselleri (Geçici veya büyük hacimli olabileceği için)
+test_images/
+temp/
+data/
+
+# Log Dosyaları
+*.log
+logs/
+
+# IDE'ler ve Editörler
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# MacOS Sistem Dosyaları
+.DS_Store
