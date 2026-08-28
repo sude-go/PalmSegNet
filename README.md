@@ -81,12 +81,15 @@ pip install -r requirements.txt
 
 ### 3. Model Weights
 
-Create a `weights/` folder in the project root directory and place the trained weight file (`model_v9.pth`) here:
+Download the pre-trained model file (`model_v9.pth`) from the **[GitHub Releases](https://github.com/sude-go/PalmSegNet/releases/tag/v1.0.0)** page.
+Create a `weights/` folder in the project root directory and place the downloaded file inside:
 
 ```text
 weights/
 └── model_v9.pth
 ```
+
+> 💡 **Note:** You can also use your own custom-trained model. Simply place your `.pth` file in the `weights/` directory and update the `PALM_V9_CHECKPOINT` environment variable to point to your new file.
 
 Alternatively, you can customize the file path using the `PALM_V9_CHECKPOINT` environment variable.
 
